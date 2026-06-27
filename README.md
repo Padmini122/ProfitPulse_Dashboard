@@ -13,16 +13,11 @@ It helps decision‑makers spot trends, compare performance, and identify growth
 - **Regional Analysis** – Bar chart and treemap (region → product) to spot geographic strengths.  
 - **Actionable Insights** – Automatic trend detection and plain‑English recommendations (e.g., "increase marketing", "review pricing").  
 - **Data Export** – Download filtered data as CSV for further analysis.  
-- **Responsive UI** – Works seamlessly on desktop, tablet, and mobile devices.  
+- **Responsive UI** – Works seamlessly on desktop, tablet, and mobile devices.
 
----
 
-## 🚀 Live Demo
 
-> *Deploy on Streamlit Cloud and share your own URL!*  
-> Example: `https://profitpulse-dashboard.streamlit.app`
 
----
 
 ## 🗂️ Project Structure
 ProfitPulse_Dashboard/
